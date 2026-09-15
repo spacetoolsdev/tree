@@ -2,8 +2,8 @@ interface TreeNode {
     [key: string]: TreeNode | null
 }
 
-const DEFAULT_IGNORES = ['node_modules', '.git', '.nuxt', '.output', 'dist', '.DS_Store', '.cache']
-const STORAGE_KEY = 'spacetools_tree_ignores'
+const DEFAULT_IGNORES = ['node_modules', '.git', '.nuxt', '.next', '.nitro', '.data', '.output', 'dist', '.DS_Store', '.cache']
+const STORAGE_KEY = 'spacetools_tree_ignores_v2'
 
 export const useDirectoryTree = () => {
     const rawPaths = ref<string[]>([])
