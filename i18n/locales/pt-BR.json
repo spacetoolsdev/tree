@@ -1,7 +1,19 @@
 {
-    "tree": {
-        "badge": "Ferramenta Ativa",
-        "title": "Árvore de Diretórios",
-        "subtitle": "Gere e organize estruturas de pastas em formato ASCII e markdown."
-    }
+  "tree": {
+    "title": "Estrutura de pastas",
+    "subtitle": "Gere a representação visual em árvore da estrutura do seu projeto",
+    "dropzoneTitle": "Selecionar pasta do projeto",
+    "dropzoneDesc": "Carregue a pasta raiz do seu projeto",
+    "ignoreTitle": "Pastas e arquivos ignorados",
+    "ignorePlaceholder": "Digite o nome da pasta ou arquivo e pressione Enter...",
+    "restoreDefaults": "Restaurar padrões",
+    "resultTitle": "Resultado gerado",
+    "itemsCount": "arquivos e pastas computados",
+    "copy": "Copiar",
+    "copied": "Copiado!",
+    "download": "Baixar .txt",
+    "clear": "Limpar",
+    "loading": "Processando arquivos e pastas...",
+    "footer": "Space Tools. Todos os direitos reservados."
+  }
 }

@@ -1,7 +1,19 @@
 {
-    "tree": {
-        "badge": "Active Tool",
-        "title": "Directory Tree",
-        "subtitle": "Generate and organize folder structures in ASCII and markdown."
-    }
+  "tree": {
+    "title": "Directory tree",
+    "subtitle": "Generate a visual tree representation of your project structure",
+    "dropzoneTitle": "Select project folder",
+    "dropzoneDesc": "Load your project's root folder",
+    "ignoreTitle": "Ignored folders and files",
+    "ignorePlaceholder": "Type folder or file name and press Enter...",
+    "restoreDefaults": "Restore defaults",
+    "resultTitle": "Generated result",
+    "itemsCount": "computed files and folders",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "download": "Download .txt",
+    "clear": "Clear",
+    "loading": "Processing files and folders...",
+    "footer": "Space Tools. All rights reserved."
+  }
 }
