@@ -61,8 +61,8 @@ const handleAddTag = () => {
 
                 <template v-else>
                     <Icon name="material-symbols-light:folder-open-outline-rounded"
-                        class="text-4xl text-app-text-secondary group-hover:text-primary transition-colors mb-2" />
-                    <span class="text-sm font-semibold text-app-text group-hover:text-primary transition-colors">
+                        class="text-4xl text-app-text-secondary group-hover:text-tree-brand-hover transition-colors mb-2" />
+                    <span class="text-sm font-semibold text-app-text group-hover:text-tree-brand-hover transition-colors">
                         {{ $t('tree.dropzoneTitle') }}
                     </span>
                     <span class="text-xs text-app-text-secondary mt-1 text-center">
@@ -80,7 +80,7 @@ const handleAddTag = () => {
                         {{ $t('tree.ignoreTitle') }}
                     </span>
                     <button type="button" @click="resetIgnoredItems"
-                        class="text-xs text-app-text-secondary hover:text-primary transition-colors cursor-pointer">
+                        class="text-xs text-app-text-secondary hover:text-tree-brand-hover transition-colors cursor-pointer">
                         {{ $t('tree.restoreDefaults') }}
                     </button>
                 </div>
@@ -88,7 +88,7 @@ const handleAddTag = () => {
                 <div class="flex gap-2">
                     <input type="text" v-model="newIgnoreItem" :disabled="isLoading"
                         @keydown.enter.prevent="handleAddTag"
-                        class="flex-1 bg-app-bg border border-app-border rounded-lg px-3 py-2 text-xs text-app-text font-mono focus:outline-none focus:border-primary transition-colors disabled:opacity-50"
+                        class="flex-1 bg-app-bg border border-app-border rounded-lg px-3 py-2 text-xs text-app-text font-mono focus:outline-none focus:border-tree-brand transition-colors disabled:opacity-50"
                         :placeholder="$t('tree.ignorePlaceholder')" />
                     <button type="button" @click="handleAddTag" :disabled="isLoading || !newIgnoreItem.trim()"
                         class="px-3 py-2 rounded-lg bg-app-card hover:bg-app-card-hover border border-app-border text-xs font-medium text-app-text disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer flex items-center justify-center">
@@ -98,10 +98,10 @@ const handleAddTag = () => {
 
                 <div class="flex flex-wrap gap-1.5 pt-1">
                     <span v-for="item in ignoredItems" :key="item"
-                        class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-app-bg border border-app-border text-xs font-mono text-app-text select-none group">
+                        class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-app-bg border border-app-border text-xs font-mono text-app-text select-none group">
                         <span>{{ item }}</span>
                         <button type="button" @click="removeIgnoredItem(item)" :disabled="isLoading"
-                            class="text-app-text-secondary hover:text-rose-400 p-0.5 rounded transition-colors cursor-pointer disabled:opacity-50"
+                            class="text-app-text-secondary hover:text-tree-brand-hover rounded transition-colors cursor-pointer disabled:opacity-50"
                             :aria-label="`Remover ${item}`">
                             <Icon name="material-symbols-light:close-rounded" class="text-sm block" />
                         </button>
