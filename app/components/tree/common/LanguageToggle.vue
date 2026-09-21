@@ -12,9 +12,11 @@ const {
 
 <template>
     <div ref="dropdownRef" class="relative inline-block text-left" @mouseenter="openMenu" @mouseleave="closeMenu">
-        <button @click="isOpen = !isOpen" aria-label="Selecionar idioma" class="inline-flex h-9 items-center justify-center gap-1 px-2 rounded-lg transition-colors duration-300 cursor-pointer select-none leading-none border border-app-border bg-app-card text-app-text">
+        <button @click="isOpen = !isOpen" aria-label="Selecionar idioma"
+            class="inline-flex h-9 items-center justify-center gap-1 px-2 rounded-lg transition-colors duration-300 cursor-pointer select-none leading-none border border-app-border bg-app-card text-app-text">
             <Icon name="material-symbols-light:language-outline-rounded" class="text-xl shrink-0" />
-            <Icon name="material-symbols-light:keyboard-arrow-down" :class="['text-base shrink-0 transition-transform duration-300', isOpen ? 'rotate-180' : '']" />
+            <Icon name="material-symbols-light:keyboard-arrow-down"
+                :class="['text-base shrink-0 transition-transform duration-300', isOpen ? 'rotate-180' : '']" />
         </button>
 
         <Transition enter-active-class="transition duration-150 ease-out" enter-from-class="opacity-0 scale-95"

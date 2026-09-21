@@ -17,14 +17,10 @@ const isSearchOpen = useState('isGlobalSearchOpen', () => false)
 
             <div class="md:flex items-center gap-4">
                 <div class="flex items-center gap-3">
-                    <TreeCommonLanguageToggle/>
-                    <CommonThemeToggle />
-
-                    <a href="https://github.com/spacetoolsdev/tree" target="_blank" rel="noopener"
-                        class="inline-flex h-10 w-8 items-center justify-center text-app-text-secondary hover:text-app-text transition-all active:opacity-60 duration-300 cursor-pointer"
-                        aria-label="GitHub Tree Tool">
-                        <Icon name="iconoir:github" class="text-xl" aria-hidden="true" />
-                    </a>
+                    <TreeCommonLanguageToggle />
+                    <TreeCommonThemeToggle />
+                    <TreeCommonHomeButton />
+                    <TreeCommonGithubButton />
                 </div>
             </div>
         </div>
