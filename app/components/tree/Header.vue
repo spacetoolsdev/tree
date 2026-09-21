@@ -17,7 +17,7 @@ const isSearchOpen = useState('isGlobalSearchOpen', () => false)
 
             <div class="md:flex items-center gap-4">
                 <div class="flex items-center gap-3">
-                    <CommonLanguageToggle />
+                    <TreeCommonLanguageToggle/>
                     <CommonThemeToggle />
 
                     <a href="https://github.com/spacetoolsdev/tree" target="_blank" rel="noopener"
