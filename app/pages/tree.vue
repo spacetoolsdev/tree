@@ -50,7 +50,7 @@ const handleAddTag = () => {
         <div class="bg-app-card border border-app-border rounded-xl p-5 space-y-4">
             <label :class="[
                 'flex flex-col items-center justify-center p-8 border-2 border-dashed border-app-border rounded-xl transition-colors',
-                isLoading ? 'bg-app-bg/80 border-primary/40 cursor-wait pointer-events-none' : 'hover:border-primary/60 bg-app-bg/50 hover:bg-app-bg/80 cursor-pointer group'
+                isLoading ? 'bg-app-bg/80 border-primary/40 cursor-wait pointer-events-none' : 'hover:border-tree-brand bg-app-bg/50 hover:bg-app-bg/80 cursor-pointer group'
             ]">
                 <div v-if="isLoading" class="flex flex-col items-center justify-center py-2">
                     <div class="h-8 w-8 rounded-full border-2 border-primary/20 border-t-primary animate-spin mb-3" />
