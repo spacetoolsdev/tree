@@ -13,7 +13,7 @@ function toggleLightDark() {
             class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-app-border bg-app-card text-app-text transition-colors duration-300 cursor-pointer active:opacity-60"
             aria-label="Alternar tema">
             <Icon
-                :name="colorMode.value === 'dark' ? 'material-symbols-light:moon-stars-rounded' : 'material-symbols-light:sunny-rounded'"
+                :name="colorMode.value === 'dark' ? 'material-symbols-light:moon-stars-outline-rounded' : 'material-symbols-light:sunny-outline-rounded'"
                 class="text-xl shrink-0" />
         </button>
 
