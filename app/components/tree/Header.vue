@@ -16,7 +16,7 @@ const isSearchOpen = useState('isGlobalSearchOpen', () => false)
             </div>
 
             <div class="md:flex items-center gap-4">
-                <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2">
                     <TreeCommonLanguageToggle />
                     <TreeCommonThemeToggle />
                     <TreeCommonHomeButton />
