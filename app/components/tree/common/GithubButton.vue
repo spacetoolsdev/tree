@@ -1,7 +1,7 @@
 <template>
     <a href="https://github.com/spacetoolsdev/tree" target="_blank" rel="noopener noreferrer"
-        class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-app-border bg-app-card text-app-text hover:bg-app-bg transition-colors duration-300 cursor-pointer select-none"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-app-border bg-app-bg hover:bg-app-card transition-colors duration-300 cursor-pointer select-none"
         aria-label="GitHub Tree Tool">
-        <Icon name="my-icon:github" class="text-lg shrink-0" aria-hidden="true" />
+        <Icon name="my-icon:github" class="text-lg text-app-text shrink-0" aria-hidden="true" />
     </a>
 </template>
