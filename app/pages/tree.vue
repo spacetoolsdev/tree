@@ -39,12 +39,7 @@ const handleAddTag = () => {
                 </p>
             </div>
 
-            <div v-if="treeOutput" class="shrink-0 self-end sm:self-auto">
-                <button @click="resetAll"
-                    class="h-8 px-3 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
-                    {{ $t('tree.clear') }}
-                </button>
-            </div>
+
         </header>
 
         <div class="bg-app-card border border-app-border rounded-xl p-5 space-y-4">
@@ -62,7 +57,8 @@ const handleAddTag = () => {
                 <template v-else>
                     <Icon name="material-symbols-light:folder-open-outline-rounded"
                         class="text-4xl text-app-text-secondary group-hover:text-tree-brand-hover transition-colors mb-2" />
-                    <span class="text-sm font-semibold text-app-text group-hover:text-tree-brand-hover transition-colors">
+                    <span
+                        class="text-sm font-semibold text-app-text group-hover:text-tree-brand-hover transition-colors">
                         {{ $t('tree.dropzoneTitle') }}
                     </span>
                     <span class="text-xs text-app-text-secondary mt-1 text-center">
@@ -75,12 +71,12 @@ const handleAddTag = () => {
             </label>
 
             <div class="space-y-3 pt-2 border-t border-app-border">
-                <div class="flex items-center justify-between">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-4">
                     <span class="text-xs font-semibold uppercase tracking-wider text-app-text-secondary">
                         {{ $t('tree.ignoreTitle') }}
                     </span>
                     <button type="button" @click="resetIgnoredItems"
-                        class="text-xs text-app-text-secondary hover:text-tree-brand-hover transition-colors cursor-pointer">
+                        class="self-start sm:self-auto text-xs text-app-text-secondary hover:text-tree-brand-hover transition-colors cursor-pointer">
                         {{ $t('tree.restoreDefaults') }}
                     </button>
                 </div>
@@ -119,17 +115,21 @@ const handleAddTag = () => {
                 </h2>
 
                 <div class="flex items-center gap-2">
+                    <button @click="resetAll"
+                        class="h-8 px-2 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
+                        {{ $t('tree.clear') }}
+                    </button>
                     <button @click="copyTree"
-                        class="h-8 px-3 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
+                        class="h-8 px-2 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
                         <Icon
                             :name="copied ? 'material-symbols-light:check-rounded' : 'material-symbols-light:content-copy-outline-rounded'"
-                            class="text-2xl" />
+                            class="text-xl" />
                         {{ copied ? $t('tree.copied') : $t('tree.copy') }}
                     </button>
 
                     <button @click="downloadTxt"
-                        class="h-8 px-3 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
-                        <Icon name="material-symbols-light:download-rounded" class="text-2xl" />
+                        class="h-8 px-2 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
+                        <Icon name="material-symbols-light:download-rounded" class="text-xl" />
                         {{ $t('tree.download') }}
                     </button>
                 </div>

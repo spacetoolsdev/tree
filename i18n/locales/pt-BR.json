@@ -12,6 +12,7 @@
     "copy": "Copiar",
     "copied": "Copiado!",
     "download": "Baixar .txt",
+    "download_filename": "estrutura-projeto.txt",
     "clear": "Limpar",
     "loading": "Processando arquivos e pastas...",
     "footer": "Space Tools. Todos os direitos reservados."

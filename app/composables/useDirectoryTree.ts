@@ -6,6 +6,7 @@ const DEFAULT_IGNORES = ['node_modules', '.git', '.nuxt', '.next', '.nitro', '.d
 const STORAGE_KEY = 'spacetools_tree_ignores_v2'
 
 export const useDirectoryTree = () => {
+    const { t } = useI18n()
     const rawPaths = ref<string[]>([])
     const treeOutput = ref('')
     const copied = ref(false)
@@ -160,7 +161,7 @@ export const useDirectoryTree = () => {
         const url = URL.createObjectURL(blob)
         const link = document.createElement('a')
         link.href = url
-        link.download = 'estrutura-projeto.txt'
+        link.download = t('tree.download_filename')
         link.click()
         URL.revokeObjectURL(url)
     }
