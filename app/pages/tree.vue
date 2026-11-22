@@ -87,7 +87,7 @@ const handleAddTag = () => {
                         class="flex-1 bg-app-bg border border-app-border rounded-lg px-3 py-2 text-xs text-app-text font-mono focus:outline-none focus:border-tree-brand transition-colors disabled:opacity-50"
                         :placeholder="$t('tree.ignorePlaceholder')" />
                     <button type="button" @click="handleAddTag" :disabled="isLoading || !newIgnoreItem.trim()"
-                        class="px-3 py-2 rounded-lg bg-app-card hover:bg-app-card-hover border border-app-border text-xs font-medium text-app-text disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer flex items-center justify-center">
+                        class="px-3 py-2 rounded-lg bg-app-card hover:bg-app-bg border border-app-border text-xs font-medium text-app-text disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer flex items-center justify-center">
                         <Icon name="material-symbols-light:add-rounded" class="text-lg" />
                     </button>
                 </div>

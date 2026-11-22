@@ -1,11 +1,9 @@
 <script setup lang="ts">
-const colorMode = useColorMode()
 const localePath = useLocalePath()
-const isSearchOpen = useState('isGlobalSearchOpen', () => false)
 </script>
 
 <template>
-    <header class="sticky top-0 z-50 w-full border-b border-app-border/20 bg-app-bg">
+    <header class="sticky top-0 z-50 w-full border-b border-app-border bg-app-bg">
         <div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-6">
 
             <div class="flex items-center gap-3">

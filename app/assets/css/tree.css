@@ -3,13 +3,3 @@
   --color-tree-brand-hover: #638F35;
   --color-tree-surface: #0f172a;
 }
-
-.light {
-  --color-tree-brand: #7CB342;
-  --color-tree-brand-hover: #638F35;
-}
-
-.theme-tree {
-  --color-primary: var(--color-tree-brand);
-  --color-primary-hover: var(--color-tree-brand-hover);
-}
