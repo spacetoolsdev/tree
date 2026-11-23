@@ -1,20 +1,25 @@
 {
-  "tree": {
-    "title": "Estrutura de pastas",
-    "subtitle": "Gere a representação visual em árvore da estrutura do seu projeto",
-    "dropzoneTitle": "Selecionar pasta do projeto",
-    "dropzoneDesc": "Carregue a pasta raiz do seu projeto",
-    "ignoreTitle": "Pastas e arquivos ignorados",
-    "ignorePlaceholder": "Digite o nome da pasta ou arquivo e pressione Enter...",
-    "restoreDefaults": "Restaurar padrões",
-    "resultTitle": "Resultado gerado",
-    "itemsCount": "arquivos e pastas computados",
-    "copy": "Copiar",
-    "copied": "Copiado!",
-    "download": "Baixar .txt",
-    "download_filename": "estrutura-projeto.txt",
-    "clear": "Limpar",
-    "loading": "Processando arquivos e pastas...",
-    "footer": "Space Tools. Todos os direitos reservados."
-  }
+    "tree": {
+        "title": "Estrutura de pastas",
+        "subtitle": "Gere a representação visual em árvore da estrutura do seu projeto",
+        "dropzoneTitle": "Selecionar pasta do projeto",
+        "dropzoneDesc": "Carregue a pasta raiz do seu projeto",
+        "ignoreTitle": "Pastas e arquivos ignorados",
+        "ignorePlaceholder": "Digite o nome da pasta ou arquivo e pressione Enter...",
+        "restoreDefaults": "Restaurar padrões",
+        "resultTitle": "Resultado gerado",
+        "itemsCount": "arquivos e pastas computados",
+        "copy": "Copiar",
+        "copied": "Copiado!",
+        "download": "Baixar .txt",
+        "download_filename": "estrutura-projeto.txt",
+        "clear": "Limpar",
+        "loading": "Processando arquivos e pastas...",
+        "footer": "Space Tools. Todos os direitos reservados.",
+        "seo": {
+            "title": "Tree - Gerador de estrutura de pastas em árvore",
+            "description": "Gere a visualização em árvore da estrutura de pastas e arquivos do seu projeto direto no navegador. Copie ou baixe em .txt com filtros personalizados.",
+            "ogAlt": "Prévia da ferramenta Tree da Space Tools gerando estrutura de pastas"
+        }
+    }
 }

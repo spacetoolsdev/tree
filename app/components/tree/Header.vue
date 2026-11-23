@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const localePath = useLocalePath()
+const { site } = useAppConfig()
 </script>
 
 <template>
@@ -9,7 +10,7 @@ const localePath = useLocalePath()
             <div class="flex items-center gap-3">
                 <NuxtLink :to="localePath('/tree')" class="flex items-center gap-2 cursor-pointer select-none"
                     :aria-label="$t('breadcrumbs.home')">
-                    <img src="/tree/logo.svg" alt="Tree - Space Tools" class="h-6 sm:h-7 w-auto" />
+                    <img src="/tree/logo.svg" :alt="`Tree - ${site.name}`" class="h-6 sm:h-7 w-auto" />
                 </NuxtLink>
             </div>
 

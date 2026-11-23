@@ -3,6 +3,39 @@ definePageMeta({
     layout: 'tree'
 })
 
+const { t, locale } = useI18n()
+const { site } = useAppConfig()
+const ogImageUrl = `${site.url}/tree/og-image.png`
+
+useSeoMeta({
+    title: () => t('tree.seo.title'),
+    description: () => t('tree.seo.description'),
+    ogTitle: () => t('tree.seo.title'),
+    ogDescription: () => t('tree.seo.description'),
+    ogImage: ogImageUrl,
+    ogImageAlt: () => t('tree.seo.ogAlt'),
+    twitterTitle: () => t('tree.seo.title'),
+    twitterDescription: () => t('tree.seo.description'),
+    twitterImage: ogImageUrl,
+    twitterImageAlt: () => t('tree.seo.ogAlt')
+})
+
+useSchemaOrg([
+    defineSoftwareApp({
+        '@type': 'WebApplication',
+        name: `Tree - ${site.name}`,
+        description: () => t('tree.seo.description'),
+        applicationCategory: 'DeveloperApplication',
+        operatingSystem: 'Any',
+        browserRequirements: 'Requires JavaScript',
+        inLanguage: () => locale.value,
+        offers: {
+            price: 0,
+            priceCurrency: 'USD'
+        }
+    })
+])
+
 const {
     treeOutput,
     copied,
