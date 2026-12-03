@@ -13,11 +13,9 @@ useSeoMeta({
     ogTitle: () => t('tree.seo.title'),
     ogDescription: () => t('tree.seo.description'),
     ogImage: ogImageUrl,
-    ogImageAlt: () => t('tree.seo.ogAlt'),
-    twitterTitle: () => t('tree.seo.title'),
-    twitterDescription: () => t('tree.seo.description'),
-    twitterImage: ogImageUrl,
-    twitterImageAlt: () => t('tree.seo.ogAlt')
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageAlt: () => t('tree.seo.ogAlt')
 })
 
 useSchemaOrg([
