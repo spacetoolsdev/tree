@@ -86,7 +86,7 @@ const handleAddTag = () => {
                 </div>
 
                 <template v-else>
-                    <Icon name="material-symbols-light:folder-open-outline-rounded"
+                    <Icon name="tabler:folder-open"
                         class="text-4xl text-app-text-secondary group-hover:text-tree-brand-hover transition-colors mb-2" />
                     <span
                         class="text-sm font-semibold text-app-text group-hover:text-tree-brand-hover transition-colors">
@@ -119,7 +119,7 @@ const handleAddTag = () => {
                         :placeholder="$t('tree.ignorePlaceholder')" />
                     <button type="button" @click="handleAddTag" :disabled="isLoading || !newIgnoreItem.trim()"
                         class="px-3 py-2 rounded-lg bg-app-card hover:bg-app-bg border border-app-border text-xs font-medium text-app-text disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer flex items-center justify-center">
-                        <Icon name="material-symbols-light:add-rounded" class="text-lg" />
+                        <Icon name="tabler:plus" class="text-lg" />
                     </button>
                 </div>
 
@@ -130,7 +130,7 @@ const handleAddTag = () => {
                         <button type="button" @click="removeIgnoredItem(item)" :disabled="isLoading"
                             class="text-app-text-secondary hover:text-tree-brand-hover rounded transition-colors cursor-pointer disabled:opacity-50"
                             :aria-label="`Remover ${item}`">
-                            <Icon name="material-symbols-light:close-rounded" class="text-sm block" />
+                            <Icon name="tabler:x" class="text-sm block" />
                         </button>
                     </span>
                 </div>
@@ -153,14 +153,14 @@ const handleAddTag = () => {
                     <button @click="copyTree"
                         class="h-8 px-2 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
                         <Icon
-                            :name="copied ? 'material-symbols-light:check-rounded' : 'material-symbols-light:content-copy-outline-rounded'"
+                            :name="copied ? 'tabler:check' : 'tabler:copy'"
                             class="text-xl" />
                         {{ copied ? $t('tree.copied') : $t('tree.copy') }}
                     </button>
 
                     <button @click="downloadTxt"
                         class="h-8 px-2 rounded-lg bg-app-bg hover:bg-app-card font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
-                        <Icon name="material-symbols-light:download-rounded" class="text-xl" />
+                        <Icon name="tabler:download" class="text-xl" />
                         {{ $t('tree.download') }}
                     </button>
                 </div>
