@@ -126,10 +126,10 @@ const handleAddTag = () => {
                 <div class="flex flex-wrap gap-1.5 pt-1">
                     <span v-for="item in ignoredItems" :key="item"
                         class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-app-bg border border-app-border text-xs font-mono text-app-text select-none group">
-                        <span>{{ item }}</span>
+                       <span>{{ item }}</span>
                         <button type="button" @click="removeIgnoredItem(item)" :disabled="isLoading"
                             class="text-app-text-secondary hover:text-tree-brand-hover rounded transition-colors cursor-pointer disabled:opacity-50"
-                            :aria-label="`Remover ${item}`">
+                            :aria-label="$t('tree.aria.removeItem', { item })">
                             <Icon name="tabler:x" class="text-sm block" />
                         </button>
                     </span>

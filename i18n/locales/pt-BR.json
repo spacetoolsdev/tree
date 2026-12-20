@@ -20,6 +20,13 @@
             "title": "Tree - Gerador de estrutura de pastas em árvore",
             "description": "Gere a visualização em árvore da estrutura de pastas e arquivos do seu projeto direto no navegador. Copie ou baixe em .txt com filtros personalizados.",
             "ogAlt": "Prévia da ferramenta Tree da Space Tools gerando estrutura de pastas"
+        },
+        "aria": {
+            "selectLanguage": "Selecionar idioma",
+            "toggleTheme": "Alternar tema",
+            "backHome": "Voltar para a Space Tools",
+            "githubRepo": "Repositório do Tree no GitHub",
+            "removeItem": "Remover {item}"
         }
     }
 }

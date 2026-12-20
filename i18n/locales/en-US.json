@@ -20,6 +20,13 @@
             "title": "Tree - Folder tree structure generator",
             "description": "Generate a tree view of your project's folder and file structure right in your browser. Copy or download it as a .txt with custom filters.",
             "ogAlt": "Preview of Space Tools Tree generating a project directory structure"
+        },
+        "aria": {
+            "selectLanguage": "Select language",
+            "toggleTheme": "Toggle theme",
+            "backHome": "Back to Space Tools",
+            "githubRepo": "Tree GitHub repository",
+            "removeItem": "Remove {item}"
         }
     }
 }
