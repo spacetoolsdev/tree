@@ -2,7 +2,7 @@
 
 ASCII folder structure generator that runs 100% in the browser, with no file uploads to a server.
 
-Part of the **Space Tools** ecosystem as a standalone Nuxt 4 layer, integrated into the main project via Git Submodule.
+Part of the **SpaceTools** ecosystem as a standalone Nuxt 4 layer, integrated into the main project via Git Submodule.
 
 ## What the tool does
 
@@ -32,7 +32,7 @@ tree/
 
 ## Parent project dependencies
 
-This layer does not work in isolation because it relies on global resources auto-imported by Space Tools:
+This layer does not work in isolation because it relies on global resources auto-imported by SpaceTools:
 
 * `useLanguageSwitcher()` for switching languages.
 * `useThemeToggle()` for toggling light and dark themes.
@@ -41,7 +41,7 @@ This layer does not work in isolation because it relies on global resources auto
 
 ## Development and publishing
 
-Code lives in this repository, while Cloudflare Pages deployments happen only from the main repository (**Space Tools**).
+Code lives in this repository, while Cloudflare Pages deployments happen only from the main repository (**SpaceTools**).
 
 1. Make your changes inside `layers/tree/` and push commits to this repository as usual. This preserves history without burning build minutes.
 2. When a change is ready to ship, update the submodule pointer at the root of the parent project and push to `main`.

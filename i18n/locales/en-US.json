@@ -15,16 +15,16 @@
         "download_filename": "project-structure.txt",
         "clear": "Clear",
         "loading": "Processing files and folders...",
-        "footer": "Space Tools. All rights reserved.",
+        "footer": "SpaceTools. All rights reserved.",
         "seo": {
             "title": "Tree - Folder tree structure generator",
             "description": "Generate a tree view of your project's folder and file structure right in your browser. Copy or download it as a .txt with custom filters.",
-            "ogAlt": "Preview of Space Tools Tree generating a project directory structure"
+            "ogAlt": "Preview of SpaceTools Tree generating a project directory structure"
         },
         "aria": {
             "selectLanguage": "Select language",
             "toggleTheme": "Toggle theme",
-            "backHome": "Back to Space Tools",
+            "backHome": "Back to SpaceTools",
             "githubRepo": "Tree GitHub repository",
             "removeItem": "Remove {item}"
         }
