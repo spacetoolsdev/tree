@@ -1,3 +1,14 @@
+// layers/tree/app/composables/useDirectoryTree.ts
+
+/**
+ * Manages browser folder selection and builds an ASCII text representation
+ * of the file structure, respecting user-defined ignore rules.
+
+ * In practice, it remembers ignored folders/files across visits, rebuilds
+ * the tree whenever that list changes, shows a brief loading state, and
+ * provides shortcuts to refresh, copy, or download the result as `.txt`.
+ */
+
 interface TreeNode {
     [key: string]: TreeNode | null
 }
@@ -32,6 +43,10 @@ export const useDirectoryTree = () => {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(ignoredItems.value))
     }
 
+    /**
+     * Builds the in-memory tree from relative paths, applying
+     * segment-based ignores and updating `totalFilesCount` with the accepted items.
+     */
     const buildTreeObject = (paths: string[], ignores: string[]) => {
         const tree: TreeNode = {}
         let count = 0
@@ -62,6 +77,10 @@ export const useDirectoryTree = () => {
         return tree
     }
 
+    /**
+     * Converts a TreeNode into an ASCII tree representation with folders before files,
+     * local alphabetical sorting, and recursive connectors.
+     */
     const renderAsciiTree = (node: TreeNode, prefix = '') => {
         let output = ''
         const keys = Object.keys(node).sort((a, b) => {
@@ -106,6 +125,10 @@ export const useDirectoryTree = () => {
         }
     }
 
+    /**
+     * Reads `webkitRelativePath`, applies a brief UX delay for `isLoading`,
+     * and clears `target.value` to allow selecting the same folder again.
+     */
     const handleFolderSelect = async (event: Event) => {
         const target = event.target as HTMLInputElement
         const files = Array.from(target.files || [])
